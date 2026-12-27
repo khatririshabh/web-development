@@ -1,0 +1,99 @@
+{
+  "model": "Tuned forest",
+  "columns": [
+    "age",
+    "current_occupation",
+    "first_interaction",
+    "profile_completed",
+    "website_visits",
+    "time_spent_on_website",
+    "page_views_per_visit",
+    "last_activity",
+    "print_media_type1",
+    "print_media_type2",
+    "digital_media",
+    "educational_channels",
+    "referral"
+  ],
+  "example": {
+    "age": 42,
+    "current_occupation": "Professional",
+    "first_interaction": "Website",
+    "profile_completed": "High",
+    "website_visits": 5,
+    "time_spent_on_website": 940,
+    "page_views_per_visit": 3.25,
+    "last_activity": "Website Activity",
+    "print_media_type1": "No",
+    "print_media_type2": "No",
+    "digital_media": "Yes",
+    "educational_channels": "No",
+    "referral": "No"
+  },
+  "categories": {
+    "current_occupation": [
+      "Professional",
+      "Student",
+      "Unemployed"
+    ],
+    "first_interaction": [
+      "Mobile App",
+      "Website"
+    ],
+    "profile_completed": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "last_activity": [
+      "Email Activity",
+      "Phone Activity",
+      "Website Activity"
+    ],
+    "print_media_type1": [
+      "No",
+      "Yes"
+    ],
+    "print_media_type2": [
+      "No",
+      "Yes"
+    ],
+    "digital_media": [
+      "No",
+      "Yes"
+    ],
+    "educational_channels": [
+      "No",
+      "Yes"
+    ],
+    "referral": [
+      "No",
+      "Yes"
+    ]
+  },
+  "bounds": {
+    "age": [
+      18.0,
+      63.0
+    ],
+    "website_visits": [
+      0.0,
+      30.0
+    ],
+    "time_spent_on_website": [
+      0.0,
+      2537.0
+    ],
+    "page_views_per_visit": [
+      0.0,
+      18.302
+    ]
+  },
+  "flags": {
+    "print_media_type1": "Newspaper",
+    "print_media_type2": "Magazine",
+    "digital_media": "Digital media",
+    "educational_channels": "Education channels",
+    "referral": "Referral"
+  }
+}

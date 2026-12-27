@@ -1,0 +1,8 @@
+dist/
+node_modules/
+__pycache__/
+*.csv
+*.ipynb
+.env*
+.venv/
+*.pyc
